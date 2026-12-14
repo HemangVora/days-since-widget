@@ -1,0 +1,66 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Whole days since the headline service last went down, 0 with a live timer while it is down; the other services' counts and states as rows; each row opens its status or incident page; refresh",
+  "asked": "factory-floor safety sign, 'it has been N days since the last accident'; flat and exact; service names as plain words, no logos, no brand colors; at 0 the look changes",
+  "theme": false,
+  "build": "rates",
+  "things": [
+    "days-since-last-accident scoreboard sign",
+    "write-in number box on the sign",
+    "safety-green header band",
+    "red danger sign",
+    "shift log with a tick box per day",
+    "flip-digit day counter"
+  ],
+  "ideas": [
+    {
+      "name": "Green safety scoreboard",
+      "body": "A full safety-green sign with one white write-in number box; the whole sign turns danger red while the headline service is down",
+      "holds": "The number box holds the day count; a small number box leads each service row; the ground says up or down",
+      "detail": "No frame, bolts, stripes or gloss; no logos",
+      "own": true,
+      "ground": "#00693A, #FFFFFF, #101312, #C4122F; dark #00562F",
+      "type": "default",
+      "rows": "small white number box with the count, then the service name and a short state",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "White enamel board",
+      "body": "A white board with a green band across the top and a black ruled number box at the left; the band turns red at 0",
+      "holds": "The band carries the sign's words, the ruled box the count, ruled lines the service rows",
+      "detail": "No green ground, no icons beside names",
+      "own": true,
+      "ground": "#FFFFFF, #0B7A43, #111111, #C4122F; dark #121514",
+      "type": "default",
+      "rows": "name at the left, count at the right, a hairline between rows",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Flip day counter",
+      "body": "A black counter with the count on two pale flip tiles split by a thin line; the tiles turn red at 0",
+      "holds": "Each tile holds one digit of the count; a narrow tile pair leads each row",
+      "detail": "No green, no sign wording beyond one line",
+      "own": false,
+      "ground": "#0E0F11, #F3F4F1, #FFC400, #E5342B; dark #0E0F11",
+      "type": "default",
+      "rows": "two small tiles with the count, then the name",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Quiet day log",
+      "body": "A white card, ink and gray text, one green for the tick icon and the row of day dots",
+      "holds": "The big number is the count; a row of dots is the last weeks, one dot a day",
+      "detail": "No sign, no box, no colored ground",
+      "own": false,
+      "ground": "#FFFFFF, #14171A, #6B7280, #1E7B34; dark #111315",
+      "type": "default",
+      "rows": "name, gray state, count at the right",
+      "fit": 3,
+      "calm": true
+    }
+  ]
+}

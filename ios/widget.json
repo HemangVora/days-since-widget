@@ -1,0 +1,44 @@
+{
+ "skill": "73843462.1e7aea42",
+ "harness": "1.1",
+ "name": "Days Since",
+ "prompt": "Make me a Home Screen widget called Days Since. It is the factory-floor safety sign, \"It has been [ 3 ] days since the last accident\", for the services developers live on. Services, as a constant list at the top of the code, headline first: Claude, OpenAI, GitHub, Cloudflare. Read each one's public status page with no key: https://tymt9n04zgry.statuspage.io (the Statuspage address of status.claude.com, which a widget cannot reach), https://status.openai.com, https://www.githubstatus.com and https://www.cloudflarestatus.com, each at /api/v2/incidents.json, and at /api/v2/incidents/unresolved.json where the host has it (OpenAI does not). An outage is an incident whose impact the vendor set to major or critical; a minor incident that is open only gets a small quiet mark. The count is whole calendar days in my time zone since the last outage was marked resolved. While an outage is open the count is 0, the sign turns red and a live timer shows how long it has been going. Look: a white safety sign with a green band across the top that says \"It has been\", the count in a black ruled number box, then \"days since Claude was last down\". Flat, no logos, no brand colors, service names as plain words. Small shows the headline service. Medium adds the other services with their counts. Large adds a row of 30 dots for each service, one a day, red on a day with an outage. A tap on a service opens its status page, or the incident's page while it is down. The count changes at local midnight by itself. Refresh about every 15 minutes, with a refresh button from medium on.",
+ "look": {
+  "level": 3,
+  "style": "White enamel board",
+  "idea": "Days since each service last went down",
+  "hero": "the headline service's day count in a black ruled number box under the green band of a safety sign",
+  "archetype": "number",
+  "palette": "white board, safety green band, black ink, danger red while down",
+  "type": "default, number 48"
+ },
+ "hosts": [
+  "tymt9n04zgry.statuspage.io",
+  "status.openai.com",
+  "www.githubstatus.com",
+  "www.cloudflarestatus.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "asked",
+   "words": "Refresh about every 15 minutes",
+   "minutes": 15
+  },
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "The count changes at local midnight by itself",
+   "every": 1440
+  },
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "a live timer shows how long it has been going",
+   "every": "second"
+  }
+ ]
+}

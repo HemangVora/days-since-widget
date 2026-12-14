@@ -1,0 +1,55 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Whole days since the headline service last went down, 0 with a running clock while it is down; the other services' counts and states as rows; each row opens its status or incident page; refresh",
+  "asked": "the factory-floor safety sign, 'it has been [ 3 ] days since the last accident'; flat and exact; service names as plain words, no logos, no brand colors; at 0 the look changes",
+  "theme": null,
+  "manner": "factory-floor safety sign: it has been N days since the last accident",
+  "build": "rates",
+  "ideas": [
+    {
+      "name": "Green sign plate",
+      "body": "count: the whole widget is the safety-green sign, with one white write-in plate for the number; the sign turns danger red while the service is down",
+      "move": "plate",
+      "holds": "the white plate holds the day count, the sign's color says up or down, a small white plate leads each service row",
+      "own": true,
+      "ground": "#0B6B3C, #FFFFFF, #0C1A13, #C4122F; night #0A4F2D",
+      "rows": "a small white plate with the count, then the name and a short state",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Sign with day digits",
+      "body": "count: a white sign board with a green head band; the count stands as large black digits, each in its own ruled cell",
+      "move": "digits",
+      "holds": "each ruled cell holds one digit of the count, the band holds the sign's words",
+      "own": true,
+      "ground": "#FFFFFF, #0B7A43, #111111, #C4122F; night #121514",
+      "rows": "the name at the start, the count at the end",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Board of four plates",
+      "body": "keys: a green sign that holds one equal plate for each service, 2 by 2, each with its count and its name under it",
+      "move": "keys",
+      "holds": "each plate holds one service's count; a red plate is a service that is down",
+      "own": true,
+      "ground": "#0B6B3C, #FFFFFF, #0C1A13, #C4122F; night #0A4F2D",
+      "rows": "none: the plates are the rows",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain day count",
+      "body": "count: a quiet ground, a label, the count as large type and one box with the other services",
+      "move": "split",
+      "holds": "the large number is the count, the box holds the three other services",
+      "own": false,
+      "ground": "#F4F6F5, #14171A, #5B6470, #1E7B34; night #15181A",
+      "rows": "name, soft state, the count at the end",
+      "fit": 2,
+      "calm": true
+    }
+  ]
+}
